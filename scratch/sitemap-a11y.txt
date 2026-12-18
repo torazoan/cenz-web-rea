@@ -1,0 +1,258 @@
+- document:
+  - banner:
+    - link "CENZ STUDIO CENZ STUDIO":
+      - /url: /id
+      - img "CENZ STUDIO"
+      - text: CENZ STUDIO
+    - navigation "Main":
+      - link "Pipeline":
+        - /url: /id#pipeline
+      - link "Fitur":
+        - /url: /id#features
+      - link "Backup":
+        - /url: /id#backup
+      - link "Harga":
+        - /url: /id#pricing
+      - link "Keamanan":
+        - /url: /id#security
+    - button "Bahasa Indonesia" [pressed]: ID
+    - button "English": EN
+    - button "Masuk dengan Discord"
+  - text: "#1 PIPELINE AUDIO ROBLOX"
+  - heading "Dari link YouTube sampai diputar di game kamu" [level=1]
+  - paragraph: Konversi audio dari YouTube atau SoundCloud, bypass moderasi dengan kontrol speed dan amplifikasi kelas pro, dan upload langsung ke akun Roblox kamu lewat Open Cloud API resmi — lalu kirim ke library musik map kamu.
+  - button "Mulai Upload Gratis"
+  - link "Gabung Discord":
+    - /url: https://discord.gg/wmEXsuMtDM
+  - text: "cenz — convert LIVE https://youtu.be/kJQP7kiw5Fk ▍ DOWNLOAD CONVERT 2.3x UPLOAD MODERATION: ACCEPTED rbxassetid:// 9021837465 GRANT UNIVERSE 7412093 PUSHED NEON CITY RP"
+  - paragraph: // 01 — PIPELINE
+  - heading "Satu link. Empat langkah. Langsung diputar." [level=2]
+  - paragraph: Semua tahap jalan di server kami. Kamu tinggal paste link — sisanya kami urus.
+  - list:
+    - listitem:
+      - paragraph: "01"
+      - heading "Paste atau drop" [level=3]
+      - paragraph: Link YouTube atau SoundCloud, atau seret file MP3 langsung — sampai 200 MB.
+    - listitem:
+      - paragraph: "02"
+      - heading "Proses" [level=3]
+      - paragraph: Pilih preset kecepatan. Amplifikasi dihitung otomatis, dan track panjang dipotong sendiri.
+    - listitem:
+      - paragraph: "03"
+      - heading "Upload" [level=3]
+      - paragraph: Dikirim ke akun Roblox Creator kamu lewat Open Cloud API resmi, moderasi dipantau langsung.
+    - listitem:
+      - paragraph: "04"
+      - heading "Di dalam game" [level=3]
+      - paragraph: Ditambahkan ke library musik map kamu lewat DataStore, dan server yang aktif langsung diberi tahu.
+      - text: BUTUH MUSIC SYSTEM
+  - paragraph: // 02 — PIPELINE AUDIO YANG LENGKAP
+  - heading "Pipeline audio yang lengkap" [level=2]
+  - paragraph: Enam hal yang dulu harus manual. Sekarang tidak satu pun.
+  - text: BUTUH MUSIC SYSTEM
+  - heading "Langsung masuk ke game kamu" [level=3]
+  - paragraph: Kirim lagu yang sudah jadi ke library musik map Roblox kamu lewat Open Cloud DataStore. Pilih albumnya, dan map kamu otomatis diberi izin untuk memutar audio itu. Pasang music system sekali, dan setiap lagu setelahnya tidak perlu Studio dan tidak perlu publish ulang.
+  - paragraph: Masih nunggu moderasi? Antre saja — kami kirim begitu Roblox menerimanya.
+  - paragraph:
+    - text: "Mengirim lagu ke dalam game kamu butuh CENZ Music System terpasang di sana — itu produk terpisah. Tanpa itu semua yang di atas tetap jalan: kamu dapat semua asset ID hasil upload dan memasangnya sendiri di game."
+    - link "Tanya di Discord":
+      - /url: https://discord.gg/wmEXsuMtDM
+  - text: BUTUH MUSIC SYSTEM
+  - heading "Kelola library langsung dari web" [level=3]
+  - paragraph: Telusuri semua album di map kamu, atur cover, ganti nama album, ubah judul atau kecepatan lagu, dan pindahkan track antar album.
+  - paragraph: Mengubah library in-game butuh CENZ Music System di map kamu.
+  - text: 30 HARI
+  - heading "Lima sekaligus" [level=3]
+  - paragraph: Antre sampai lima lagu dalam satu kali submit lalu tinggalkan. Tiap baris melaporkan hasilnya sendiri.
+  - heading "Auto-Split untuk Roblox" [level=3]
+  - paragraph: Roblox membatasi satu aset audio maksimal tujuh menit. Track yang lebih panjang dipotong tepat di batas paket dan diunggah sebagai bagian bernomor, siap diputar berurutan di dalam game.
+  - paragraph: // 400 DETIK PER BAGIAN — DIEKSPOR SEBAGAI TABEL LUA SIAP TEMPEL
+  - heading "Sumber apa pun, satu kontrol" [level=3]
+  - paragraph: Paste link atau drop file, lalu pilih preset. Cuma itu isi antarmukanya.
+  - heading "Pantau Moderasi Real-Time" [level=3]
+  - paragraph: Lihat status moderasi tiap aset secara langsung — Pending, Diterima, atau Ditolak — begitu Roblox memutuskan.
+  - text: Menunggu Moderasi Diterima Ditolak
+  - paragraph: MAKS FILE
+  - paragraph: 200 MB
+  - paragraph: UPLOAD
+  - paragraph: OPEN CLOUD
+  - paragraph: KIRIM
+  - paragraph: DATASTORE
+  - paragraph: PEMBAYARAN
+  - paragraph: QRIS
+  - paragraph: // 03 — BACKUP DATASTORE
+  - heading "Data game kamu, aman di luar Roblox" [level=2]
+  - paragraph: Snapshot semua DataStore di game kamu pakai key Open Cloud, unduh, lalu kembalikan kapan pun ada masalah.
+  - text: "JADWAL: 30 HARI KE ATAS"
+  - heading "Snapshot sekarang atau terjadwal" [level=3]
+  - paragraph: Ambil sekali klik, atau biarkan CENZ membuat snapshot game kamu setiap hari atau seminggu sekali di jam yang kamu pilih (WIB). Pilih DataStore mana yang ikut, termasuk leaderboard.
+  - heading "Pulihkan tanpa mengganggu game yang live" [level=3]
+  - paragraph: Kembalikan snapshot ke game yang sama atau game lain. “Biarkan apa adanya” hanya menulis key yang belum ada, jadi data pemain yang sekarang tetap aman.
+  - heading "Tanpa script di game kamu" [level=3]
+  - paragraph: Hubungkan pakai API key Open Cloud dari Roblox. Tidak ada yang perlu dipasang atau dipublish, key-nya disimpan terenkripsi, dan tidak butuh izin delete.
+  - heading "Unduh, lalu pulihkan dari file" [level=3]
+  - paragraph: Setiap snapshot bisa diunduh. Upload lagi file-nya nanti untuk memulihkan, bahkan ke game yang berbeda.
+  - paragraph: // FILE YANG DIUPLOAD DISIMPAN 24 JAM
+  - heading "Backup unduh saja" [level=3]
+  - text: GRATIS · 7 HARI
+  - list:
+    - listitem: Sampai 2.000 record per DataStore
+    - listitem: "Paket 7 hari: sampai 10.000 record per DataStore, satu snapshot per game setiap hari"
+    - listitem: Satu snapshot per game setiap 7 hari
+    - listitem: Unduh dalam 24 jam setelah selesai
+  - heading "Backup online" [level=3]
+  - text: 30 HARI · 3 BULAN
+  - list:
+    - listitem: Penyimpanan backup 1 GB
+    - listitem: Sampai 50.000 record per DataStore
+    - listitem: Snapshot otomatis, harian atau mingguan
+    - listitem: Snapshot harian disimpan 7 hari, mingguan 30 hari
+  - paragraph: Backup butuh API key Open Cloud untuk game kamu dan keanggotaan di Discord CENZ. Tidak perlu music system.
+  - paragraph: // 04 — HARGA UNTUK PARA KREATOR
+  - heading "Harga untuk para kreator" [level=2]
+  - paragraph: Bergabung dengan ribuan kreator Roblox yang upload audio tiap hari. Mulai gratis, upgrade saat kamu berkembang.
+  - table "Bandingkan paket":
+    - caption: Bandingkan paket
+    - rowgroup:
+      - 'row "DI SEMUA PAKET Upload otomatis ke Roblox Pantau status moderasi HARGA DALAM RUPIAH · BAYAR PAKAI QRIS Gratis Rp 0 SELAMANYA Coba seluruh pipeline, gratis Aktifkan 7 Hari Rp 85.000 UNTUK 7 HARI ±Rp 12.143/hari Tambah konversi tanpa batas Beli Sekarang POPULER 30 Hari Rp 180.000 UNTUK 30 HARI Rp 6.000/hari Tambah bulk convert dan backup online Beli Sekarang HEMAT RP 90.000 3 Bulan Harga normal: Rp 540.000 Rp 450.000 UNTUK 3 BULAN Rp 5.000/hari Tambah album lagu accepted Beli Sekarang"':
+        - columnheader "DI SEMUA PAKET Upload otomatis ke Roblox Pantau status moderasi HARGA DALAM RUPIAH · BAYAR PAKAI QRIS":
+          - paragraph: DI SEMUA PAKET
+          - list:
+            - listitem: Upload otomatis ke Roblox
+            - listitem: Pantau status moderasi
+          - paragraph: HARGA DALAM RUPIAH · BAYAR PAKAI QRIS
+        - columnheader "Gratis Rp 0 SELAMANYA Coba seluruh pipeline, gratis Aktifkan":
+          - heading "Gratis" [level=3]
+          - paragraph
+          - paragraph: Rp 0
+          - paragraph: SELAMANYA
+          - paragraph
+          - paragraph: Coba seluruh pipeline, gratis
+          - button "Aktifkan"
+        - columnheader "7 Hari Rp 85.000 UNTUK 7 HARI ±Rp 12.143/hari Tambah konversi tanpa batas Beli Sekarang":
+          - heading "7 Hari" [level=3]
+          - paragraph
+          - paragraph: Rp 85.000
+          - paragraph: UNTUK 7 HARI
+          - paragraph: ±Rp 12.143/hari
+          - paragraph: Tambah konversi tanpa batas
+          - button "Beli Sekarang"
+        - columnheader "POPULER 30 Hari Rp 180.000 UNTUK 30 HARI Rp 6.000/hari Tambah bulk convert dan backup online Beli Sekarang":
+          - text: POPULER
+          - heading "30 Hari" [level=3]
+          - paragraph
+          - paragraph: Rp 180.000
+          - paragraph: UNTUK 30 HARI
+          - paragraph: Rp 6.000/hari
+          - paragraph: Tambah bulk convert dan backup online
+          - button "Beli Sekarang"
+        - 'columnheader "HEMAT RP 90.000 3 Bulan Harga normal: Rp 540.000 Rp 450.000 UNTUK 3 BULAN Rp 5.000/hari Tambah album lagu accepted Beli Sekarang"':
+          - text: HEMAT RP 90.000
+          - heading "3 Bulan" [level=3]
+          - paragraph: "Harga normal: Rp 540.000"
+          - paragraph: Rp 450.000
+          - paragraph: UNTUK 3 BULAN
+          - paragraph: Rp 5.000/hari
+          - paragraph: Tambah album lagu accepted
+          - button "Beli Sekarang"
+    - rowgroup:
+      - row "AUDIO":
+        - rowheader "AUDIO"
+      - row "Konversi audio 2 / 24 jam Tanpa batas Tanpa batas Tanpa batas":
+        - rowheader "Konversi audio"
+        - cell "2 / 24 jam"
+        - cell "Tanpa batas"
+        - cell "Tanpa batas"
+        - cell "Tanpa batas"
+      - row "Kontrol kecepatan Tidak termasuk Termasuk Termasuk Termasuk":
+        - rowheader "Kontrol kecepatan"
+        - cell "Tidak termasuk"
+        - cell "Termasuk"
+        - cell "Termasuk"
+        - cell "Termasuk"
+      - row "Dukungan prioritas Tidak termasuk Termasuk Termasuk Termasuk":
+        - rowheader "Dukungan prioritas"
+        - cell "Tidak termasuk"
+        - cell "Termasuk"
+        - cell "Termasuk"
+        - cell "Termasuk"
+      - row "Bulk convert Tidak termasuk Tidak termasuk 5 lagu sekaligus 5 lagu sekaligus":
+        - rowheader "Bulk convert"
+        - cell "Tidak termasuk"
+        - cell "Tidak termasuk"
+        - cell "5 lagu sekaligus"
+        - cell "5 lagu sekaligus"
+      - row "Album lagu accepted Tidak termasuk Tidak termasuk Tidak termasuk Termasuk":
+        - rowheader "Album lagu accepted"
+        - cell "Tidak termasuk"
+        - cell "Tidak termasuk"
+        - cell "Tidak termasuk"
+        - cell "Termasuk"
+    - rowgroup:
+      - row "BACKUP DATASTORE":
+        - rowheader "BACKUP DATASTORE"
+      - row "Backup DataStoreDetail Unduh Unduh Online · 1 GB Online · 1 GB":
+        - rowheader "Backup DataStoreDetail":
+          - text: Backup DataStore
+          - link "Detail":
+            - /url: "#backup"
+        - cell "Unduh"
+        - cell "Unduh"
+        - cell "Online · 1 GB"
+        - cell "Online · 1 GB"
+  - paragraph: Semua paket sudah termasuk konversi, bypass, upload ke Roblox, dan pantau moderasi. Mengirim lagu langsung ke library game kamu butuh CENZ Music System yang dijual terpisah.
+  - paragraph: // 05 — KEAMANAN
+  - heading "Dibangun untuk dipercaya memegang API key kamu" [level=2]
+  - paragraph: Menghubungkan akun Roblox berarti menyerahkan Open Cloud key. Ini persisnya yang terjadi pada key itu.
+  - list:
+    - listitem:
+      - heading "Terenkripsi saat disimpan" [level=3]
+      - paragraph: Setiap key disimpan dengan enkripsi terautentikasi AES-256-GCM — ciphertext, IV, dan auth tag. Tidak pernah plaintext.
+    - listitem:
+      - heading "Tidak pernah dikirim balik, tidak pernah dicatat" [level=3]
+      - paragraph: Tidak ada endpoint yang mengembalikan key kamu atau ciphertext-nya. Key hanya keluar dari server kami di dalam header permintaan ke Roblox.
+    - listitem:
+      - heading "Hanya scope yang benar-benar kami pakai" [level=3]
+      - paragraph: "Kami hanya minta izin DataStore yang dipakai tiap fitur: read, create, dan update untuk audio; list, serta read dan write leaderboard, untuk backup. Kami tidak pernah minta delete."
+    - listitem:
+      - heading "Unlink menghapusnya" [level=3]
+      - paragraph: Unlink menghapus key tersimpan dari database kami sepenuhnya — benar-benar dihapus, bukan sekadar ditandai.
+  - text: AUTH
+  - heading "Autentikasi Aman" [level=3]
+  - paragraph: OAuth 2.0 lewat Discord, kredensial terenkripsi AES-256
+  - text: TRANSPORT
+  - heading "Terenkripsi HTTPS" [level=3]
+  - paragraph: HTTPS di semua jalur, HSTS aktif, dengan set header keamanan yang ketat
+  - text: BILLING
+  - heading "Pembayaran Aman" [level=3]
+  - paragraph: Pembayaran lewat Midtrans — detail kartu tidak pernah sampai ke server kami
+  - paragraph:
+    - text: Baca
+    - link "Kebijakan Privasi":
+      - /url: /id/privacy
+    - text: dan
+    - link "Ketentuan Layanan":
+      - /url: /id/terms
+    - text: kami
+  - paragraph: // 06 — MULAI UPLOAD GRATIS
+  - heading "Lagu berikutnya bisa diputar di game dalam hitungan menit" [level=2]
+  - paragraph: Masuk dengan Discord dan konversi track pertamamu gratis.
+  - button "Mulai Upload Gratis"
+  - link "Gabung Discord":
+    - /url: https://discord.gg/wmEXsuMtDM
+  - paragraph: SELURUH PIPELINE
+  - list:
+    - listitem: Paste atau drop
+    - listitem: Proses
+    - listitem: Upload
+    - listitem: Di dalam game — dengan music system
+  - paragraph: Gratis untuk mulai — 2 konversi setiap 24 jam, tanpa detail pembayaran.
+  - contentinfo:
+    - paragraph: © 2026 CENZ STUDIO — AUDIO PIPELINE FOR ROBLOX
+    - link "Privacy Policy":
+      - /url: /id/privacy
+    - link "Terms of Service":
+      - /url: /id/terms
+    - link "Support":
+      - /url: https://discord.gg/wmEXsuMtDM
+  - alert

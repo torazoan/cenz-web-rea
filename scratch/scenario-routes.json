@@ -1,0 +1,46 @@
+{
+  "browser": {
+    "mode": "launch",
+    "executable_path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+    "headless": true
+  },
+  "start_url": {
+    "url": "https://beta.cenzstudio.com/robots.txt"
+  },
+  "actions": [
+    { "step_id": "wait-robots", "action": "wait_for_timeout", "duration_ms": 1200 },
+    { "step_id": "goto-sitemap", "action": "goto", "wait_until": "domcontentloaded", "destination": { "url": "https://beta.cenzstudio.com/sitemap.xml" } },
+    { "step_id": "wait-sitemap", "action": "wait_for_timeout", "duration_ms": 1200 },
+    { "step_id": "goto-privacy", "action": "goto", "wait_until": "domcontentloaded", "destination": { "url": "https://beta.cenzstudio.com/en/privacy" } },
+    { "step_id": "wait-privacy", "action": "wait_for_timeout", "duration_ms": 1500 },
+    { "step_id": "goto-terms", "action": "goto", "wait_until": "domcontentloaded", "destination": { "url": "https://beta.cenzstudio.com/en/terms" } },
+    { "step_id": "wait-terms", "action": "wait_for_timeout", "duration_ms": 1500 },
+    { "step_id": "goto-id", "action": "goto", "wait_until": "domcontentloaded", "destination": { "url": "https://beta.cenzstudio.com/id" } },
+    { "step_id": "wait-id", "action": "wait_for_timeout", "duration_ms": 1500 },
+    { "step_id": "goto-dashboard", "action": "goto", "wait_until": "domcontentloaded", "destination": { "url": "https://beta.cenzstudio.com/en/dashboard" } },
+    { "step_id": "wait-dashboard", "action": "wait_for_timeout", "duration_ms": 1200 },
+    { "step_id": "goto-convert", "action": "goto", "wait_until": "domcontentloaded", "destination": { "url": "https://beta.cenzstudio.com/en/convert" } },
+    { "step_id": "wait-convert", "action": "wait_for_timeout", "duration_ms": 1200 },
+    { "step_id": "goto-backup", "action": "goto", "wait_until": "domcontentloaded", "destination": { "url": "https://beta.cenzstudio.com/en/backup" } },
+    { "step_id": "wait-backup", "action": "wait_for_timeout", "duration_ms": 1200 },
+    { "step_id": "goto-admin", "action": "goto", "wait_until": "domcontentloaded", "destination": { "url": "https://beta.cenzstudio.com/en/admin" } },
+    { "step_id": "wait-admin", "action": "wait_for_timeout", "duration_ms": 1200 },
+    { "step_id": "goto-login", "action": "goto", "wait_until": "domcontentloaded", "destination": { "url": "https://beta.cenzstudio.com/en/login" } },
+    { "step_id": "wait-login", "action": "wait_for_timeout", "duration_ms": 1200 }
+  ],
+  "capture": {
+    "after_each_step": ["url", "accessibility"],
+    "at_end": ["url", "storage"],
+    "events": ["network", "console", "page-errors"],
+    "network": {
+      "request_body": false,
+      "response_body": true,
+      "header_values": true
+    },
+    "limits": {
+      "max_network_transactions": 1024,
+      "max_network_body_bytes": 65536,
+      "max_network_body_allocation_bytes": 4194304
+    }
+  }
+}

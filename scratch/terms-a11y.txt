@@ -1,0 +1,85 @@
+- document:
+  - banner:
+    - link "CENZ STUDIO CENZ STUDIO":
+      - /url: /en
+      - img "CENZ STUDIO"
+      - text: CENZ STUDIO
+    - navigation "Main":
+      - link "Pipeline":
+        - /url: /en#pipeline
+      - link "Features":
+        - /url: /en#features
+      - link "Backup":
+        - /url: /en#backup
+      - link "Pricing":
+        - /url: /en#pricing
+      - link "Security":
+        - /url: /en#security
+    - button "Bahasa Indonesia": ID
+    - button "English" [pressed]: EN
+    - button "Login with Discord"
+  - main:
+    - heading "Terms of Service" [level=1]
+    - heading "Acceptance of Terms" [level=2]
+    - paragraph: By accessing CENZ STUDIO, you agree to these terms. If you disagree, please do not use our service.
+    - heading "Service Description" [level=2]
+    - paragraph: "CENZ STUDIO provides:"
+    - list:
+      - listitem: Audio conversion from YouTube and SoundCloud
+      - listitem: Automatic upload to Roblox via official Open Cloud API
+      - listitem: Subscription-based access to premium features
+    - heading "User Responsibilities" [level=2]
+    - paragraph: "You agree to:"
+    - list:
+      - listitem: Only convert and upload content you have rights to use
+      - listitem: Comply with Roblox Terms of Service and Community Standards
+      - listitem: Keep your Roblox API credentials secure and private
+      - listitem: Not abuse, reverse-engineer, or attempt to exploit our service
+      - listitem: Not use the service for illegal purposes or copyright infringement
+    - heading "Subscriptions & Payments" [level=2]
+    - list:
+      - listitem: Subscriptions are billed weekly or monthly via Midtrans (QRIS)
+      - listitem: No automatic refunds for partial usage or change of mind
+      - listitem: You can cancel anytime from your dashboard
+      - listitem: Service access continues until the end of your billing period
+      - listitem: Prices may change with 30 days notice to active subscribers
+    - heading "Service Availability" [level=2]
+    - paragraph: "We strive for 99% uptime but do not guarantee uninterrupted service. We are not liable for:"
+    - list:
+      - listitem: Roblox API downtime, rate limits, or policy changes
+      - listitem: YouTube/SoundCloud API restrictions or content removal
+      - listitem: Temporary service interruptions for maintenance
+      - listitem: Third-party infrastructure failures
+    - heading "Limitation of Liability" [level=2]
+    - paragraph: "CENZ STUDIO is provided \"as-is\" without warranties. We are not responsible for:"
+    - list:
+      - listitem: Content copyright violations by users
+      - listitem: Roblox account actions due to policy violations
+      - listitem: Data loss due to third-party service failures
+      - listitem: Financial losses from service downtime
+    - heading "Account Termination" [level=2]
+    - paragraph: "We reserve the right to suspend or terminate accounts that:"
+    - list:
+      - listitem: Violate these terms of service
+      - listitem: Abuse the service or API rate limits
+      - listitem: Engage in fraudulent payment activity
+      - listitem: Upload illegal or infringing content
+    - heading "Contact" [level=2]
+    - paragraph: "For questions about these terms:"
+    - paragraph:
+      - text: "Email:"
+      - link "support@cenzstudio.com":
+        - /url: mailto:support@cenzstudio.com
+      - text: "Discord:"
+      - link "Join our server":
+        - /url: https://discord.gg/wmEXsuMtDM
+    - paragraph: "Last updated: March 1, 2026"
+  - contentinfo:
+    - paragraph: © 2026 CENZ STUDIO — AUDIO PIPELINE FOR ROBLOX
+    - link "Privacy Policy":
+      - /url: /en/privacy
+    - link "Terms of Service":
+      - /url: /en/terms
+    - link "Support":
+      - /url: https://discord.gg/wmEXsuMtDM
+  - alert

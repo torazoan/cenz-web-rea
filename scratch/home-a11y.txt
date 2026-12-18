@@ -1,0 +1,257 @@
+- document:
+  - banner:
+    - link "CENZ STUDIO CENZ STUDIO":
+      - /url: /en
+      - img "CENZ STUDIO"
+      - text: CENZ STUDIO
+    - navigation "Main":
+      - link "Pipeline":
+        - /url: /en#pipeline
+      - link "Features":
+        - /url: /en#features
+      - link "Backup":
+        - /url: /en#backup
+      - link "Pricing":
+        - /url: /en#pricing
+      - link "Security":
+        - /url: /en#security
+    - button "Bahasa Indonesia": ID
+    - button "English" [pressed]: EN
+    - button "Login with Discord"
+  - text: "#1 ROBLOX AUDIO PIPELINE"
+  - heading "From a YouTube link to playing in your game" [level=1]
+  - paragraph: Convert audio from YouTube or SoundCloud, bypass moderation with pro-grade speed and amplification, and upload straight to your Roblox account through the official Open Cloud API — then send it into your map's music library.
+  - button "Start Uploading Free"
+  - link "Join Discord":
+    - /url: https://discord.gg/wmEXsuMtDM
+  - text: "cenz — convert LIVE https://youtu.be/kJQP7kiw5Fk ▍ DOWNLOAD CONVERT 2.3x UPLOAD MODERATION: ACCEPTED rbxassetid:// 9021837465 GRANT UNIVERSE 7412093 PUSHED NEON CITY RP"
+  - paragraph: // 01 — PIPELINE
+  - heading "One link in. Four steps. Playing in game." [level=2]
+  - paragraph: Every stage runs on our servers. You paste the link — we do the rest.
+  - list:
+    - listitem:
+      - paragraph: "01"
+      - heading "Paste or drop" [level=3]
+      - paragraph: A YouTube or SoundCloud link, or drag an MP3 straight in — up to 200 MB.
+    - listitem:
+      - paragraph: "02"
+      - heading "Process" [level=3]
+      - paragraph: Pick a speed preset. Amplification is derived for you, and long tracks split themselves.
+    - listitem:
+      - paragraph: "03"
+      - heading "Upload" [level=3]
+      - paragraph: Sent to your Roblox Creator account over the official Open Cloud API, moderation tracked live.
+    - listitem:
+      - paragraph: "04"
+      - heading "In your game" [level=3]
+      - paragraph: Added to your map's music library over the DataStore, and live servers are notified at once.
+      - text: NEEDS MUSIC SYSTEM
+  - paragraph: // 02 — THE COMPLETE AUDIO PIPELINE
+  - heading "The complete audio pipeline" [level=2]
+  - paragraph: Six things that used to be manual. None of them are any more.
+  - text: NEEDS MUSIC SYSTEM
+  - heading "Straight into your game" [level=3]
+  - paragraph: Send a finished song into your Roblox map's in-game music library over the Open Cloud DataStore. Choose the album it lands in, and your map is granted permission to play the audio automatically. Install the music system once, and every song after that needs no Studio and no republish.
+  - paragraph: Still awaiting moderation? Queue it — we send it the moment Roblox accepts it.
+  - paragraph:
+    - text: "Sending songs into your game needs the CENZ Music System installed in it — that is a separate product. Without it everything above still works: you get every uploaded asset ID and place them in your game yourself."
+    - link "Ask in Discord":
+      - /url: https://discord.gg/wmEXsuMtDM
+  - text: NEEDS MUSIC SYSTEM
+  - heading "Manage the library from the web" [level=3]
+  - paragraph: Browse every album in your map, set cover art, rename albums, edit a song's title or playback speed, and move tracks between them.
+  - paragraph: Editing the in-game library needs the CENZ Music System in your map.
+  - text: 30 DAYS
+  - heading "Five at once" [level=3]
+  - paragraph: Queue up to five songs in a single submit and walk away. Every row reports its own result.
+  - heading "Auto-Split for Roblox" [level=3]
+  - paragraph: Roblox caps a single audio asset at seven minutes. Longer tracks are cut on packet boundaries and uploaded as numbered parts, ready to queue back-to-back in game.
+  - paragraph: // 400s PER PART — EXPORTED AS A READY-TO-PASTE LUA TABLE
+  - heading "Any source, one control" [level=3]
+  - paragraph: Paste a link or drop a file, then pick a preset. That is the whole interface.
+  - heading "Real-Time Moderation Tracking" [level=3]
+  - paragraph: Watch every asset's moderation status live — Pending, Accepted, or Rejected — the moment Roblox decides.
+  - text: Pending Moderation Accepted Rejected
+  - paragraph: MAX FILE
+  - paragraph: 200 MB
+  - paragraph: UPLOAD
+  - paragraph: OPEN CLOUD
+  - paragraph: PUSH
+  - paragraph: DATASTORE
+  - paragraph: PAYMENT
+  - paragraph: QRIS
+  - paragraph: // 03 — DATASTORE BACKUP
+  - heading "Your game's data, kept safe outside Roblox" [level=2]
+  - paragraph: Snapshot every DataStore in your game with an Open Cloud key, download it, and put it back when something goes wrong.
+  - text: "SCHEDULE: 30 DAYS & UP"
+  - heading "Snapshots, now or on a schedule" [level=3]
+  - paragraph: Take one with a click, or let CENZ snapshot your game every day or once a week at the hour you pick (WIB). Choose which DataStores go in, leaderboards included.
+  - heading "Restore without breaking a live game" [level=3]
+  - paragraph: Put a snapshot back into the same game or another one. “Leave it as it is” only writes keys that are missing, so players' current data stays.
+  - heading "No script in your game" [level=3]
+  - paragraph: Connect with a Roblox Open Cloud API key. Nothing to install or publish, the key is stored encrypted, and it never needs delete.
+  - heading "Download it, restore it from a file" [level=3]
+  - paragraph: Every snapshot can be downloaded. Upload the file back later to restore it, even into a different game.
+  - paragraph: // UPLOADED FILES ARE KEPT FOR 24 HOURS
+  - heading "Download-only backup" [level=3]
+  - text: FREE · 7 DAYS
+  - list:
+    - listitem: Up to 2,000 records per DataStore
+    - listitem: "7-day plan: up to 10,000 records per DataStore, one snapshot per game every day"
+    - listitem: One snapshot per game every 7 days
+    - listitem: Download it within 24 hours of finishing
+  - heading "Online backup" [level=3]
+  - text: 30 DAYS · 3 MONTHS
+  - list:
+    - listitem: 1 GB of backup storage
+    - listitem: Up to 50,000 records per DataStore
+    - listitem: Automatic snapshots, daily or weekly
+    - listitem: Daily snapshots kept 7 days, weekly kept 30 days
+  - paragraph: Backups need a Roblox Open Cloud API key for your game and membership of the CENZ Discord. No music system needed.
+  - paragraph: // 04 — PRICING BUILT FOR CREATORS
+  - heading "Pricing built for creators" [level=2]
+  - paragraph: Join thousands of Roblox creators shipping audio every day. Start free, upgrade when you scale.
+  - table "Compare plans":
+    - caption: Compare plans
+    - rowgroup:
+      - 'row "IN EVERY PLAN Auto upload to Roblox Moderation status tracking PRICES IN IDR · PAY WITH QRIS Free Rp 0 FOREVER Try the whole pipeline, free Activate 7 Days Rp 85,000 FOR 7 DAYS ±Rp 12,143/day Adds unlimited conversions Buy Now POPULAR 30 Days Rp 180,000 FOR 30 DAYS Rp 6,000/day Adds bulk convert and online backup Buy Now SAVE RP 90,000 3 Months Regular price: Rp 540,000 Rp 450,000 FOR 3 MONTHS Rp 5,000/day Adds the album of accepted songs Buy Now"':
+        - columnheader "IN EVERY PLAN Auto upload to Roblox Moderation status tracking PRICES IN IDR · PAY WITH QRIS":
+          - paragraph: IN EVERY PLAN
+          - list:
+            - listitem: Auto upload to Roblox
+            - listitem: Moderation status tracking
+          - paragraph: PRICES IN IDR · PAY WITH QRIS
+        - columnheader "Free Rp 0 FOREVER Try the whole pipeline, free Activate":
+          - heading "Free" [level=3]
+          - paragraph
+          - paragraph: Rp 0
+          - paragraph: FOREVER
+          - paragraph
+          - paragraph: Try the whole pipeline, free
+          - button "Activate"
+        - columnheader "7 Days Rp 85,000 FOR 7 DAYS ±Rp 12,143/day Adds unlimited conversions Buy Now":
+          - heading "7 Days" [level=3]
+          - paragraph
+          - paragraph: Rp 85,000
+          - paragraph: FOR 7 DAYS
+          - paragraph: ±Rp 12,143/day
+          - paragraph: Adds unlimited conversions
+          - button "Buy Now"
+        - columnheader "POPULAR 30 Days Rp 180,000 FOR 30 DAYS Rp 6,000/day Adds bulk convert and online backup Buy Now":
+          - text: POPULAR
+          - heading "30 Days" [level=3]
+          - paragraph
+          - paragraph: Rp 180,000
+          - paragraph: FOR 30 DAYS
+          - paragraph: Rp 6,000/day
+          - paragraph: Adds bulk convert and online backup
+          - button "Buy Now"
+        - 'columnheader "SAVE RP 90,000 3 Months Regular price: Rp 540,000 Rp 450,000 FOR 3 MONTHS Rp 5,000/day Adds the album of accepted songs Buy Now"':
+          - text: SAVE RP 90,000
+          - heading "3 Months" [level=3]
+          - paragraph: "Regular price: Rp 540,000"
+          - paragraph: Rp 450,000
+          - paragraph: FOR 3 MONTHS
+          - paragraph: Rp 5,000/day
+          - paragraph: Adds the album of accepted songs
+          - button "Buy Now"
+    - rowgroup:
+      - row "AUDIO":
+        - rowheader "AUDIO"
+      - row "Audio conversions 2 / 24 h Unlimited Unlimited Unlimited":
+        - rowheader "Audio conversions"
+        - cell "2 / 24 h"
+        - cell "Unlimited"
+        - cell "Unlimited"
+        - cell "Unlimited"
+      - row "Speed control Not included Included Included Included":
+        - rowheader "Speed control"
+        - cell "Not included"
+        - cell "Included"
+        - cell "Included"
+        - cell "Included"
+      - row "Priority support Not included Included Included Included":
+        - rowheader "Priority support"
+        - cell "Not included"
+        - cell "Included"
+        - cell "Included"
+        - cell "Included"
+      - row "Bulk convert Not included Not included 5 songs at once 5 songs at once":
+        - rowheader "Bulk convert"
+        - cell "Not included"
+        - cell "Not included"
+        - cell "5 songs at once"
+        - cell "5 songs at once"
+      - row "Album of accepted songs Not included Not included Not included Included":
+        - rowheader "Album of accepted songs"
+        - cell "Not included"
+        - cell "Not included"
+        - cell "Not included"
+        - cell "Included"
+    - rowgroup:
+      - row "DATASTORE BACKUP":
+        - rowheader "DATASTORE BACKUP"
+      - row "DataStore backupDetails Download Download Online · 1 GB Online · 1 GB":
+        - rowheader "DataStore backupDetails":
+          - text: DataStore backup
+          - link "Details":
+            - /url: "#backup"
+        - cell "Download"
+        - cell "Download"
+        - cell "Online · 1 GB"
+        - cell "Online · 1 GB"
+  - paragraph: Every plan covers converting, bypassing, uploading to Roblox and moderation tracking. Sending songs straight into your game's library additionally needs the CENZ Music System, sold separately.
+  - paragraph: // 05 — SECURITY
+  - heading "Built to be trusted with your keys" [level=2]
+  - paragraph: Linking your Roblox account means handing over an Open Cloud key. Here is exactly what happens to it.
+  - list:
+    - listitem:
+      - heading "Encrypted at rest" [level=3]
+      - paragraph: Every key is stored with AES-256-GCM authenticated encryption — ciphertext, IV and auth tag. Never plaintext.
+    - listitem:
+      - heading "Never sent back, never logged" [level=3]
+      - paragraph: No endpoint returns your key or its ciphertext. It only leaves our servers inside a request header to Roblox.
+    - listitem:
+      - heading "Only the scopes we actually use" [level=3]
+      - paragraph: "We only ask for the DataStore permissions each feature uses: read, create and update for audio; list, plus read and write on leaderboards, for backups. We never ask for delete."
+    - listitem:
+      - heading "Unlinking deletes it" [level=3]
+      - paragraph: Unlink removes the stored key from our database outright — an actual delete, not a flag.
+  - text: AUTH
+  - heading "Secure Authentication" [level=3]
+  - paragraph: OAuth 2.0 via Discord, AES-256 encrypted credentials
+  - text: TRANSPORT
+  - heading "HTTPS Encrypted" [level=3]
+  - paragraph: HTTPS everywhere, HSTS enabled, with a locked-down security header set
+  - text: BILLING
+  - heading "Secure Payments" [level=3]
+  - paragraph: Payments run through Midtrans — card details never reach our servers
+  - paragraph:
+    - text: Read our
+    - link "Privacy Policy":
+      - /url: /en/privacy
+    - text: and
+    - link "Terms of Service":
+      - /url: /en/terms
+  - paragraph: // 06 — START UPLOADING FREE
+  - heading "Your next song could be in game in minutes" [level=2]
+  - paragraph: Sign in with Discord and convert your first track free.
+  - button "Start Uploading Free"
+  - link "Join Discord":
+    - /url: https://discord.gg/wmEXsuMtDM
+  - paragraph: THE WHOLE PIPELINE
+  - list:
+    - listitem: Paste or drop
+    - listitem: Process
+    - listitem: Upload
+    - listitem: In your game — with the music system
+  - paragraph: Free to start — 2 conversions every 24 hours, no payment details.
+  - contentinfo:
+    - paragraph: © 2026 CENZ STUDIO — AUDIO PIPELINE FOR ROBLOX
+    - link "Privacy Policy":
+      - /url: /en/privacy
+    - link "Terms of Service":
+      - /url: /en/terms
+    - link "Support":
+      - /url: https://discord.gg/wmEXsuMtDM
+  - alert

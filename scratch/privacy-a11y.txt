@@ -1,0 +1,87 @@
+- document:
+  - banner:
+    - link "CENZ STUDIO CENZ STUDIO":
+      - /url: /en
+      - img "CENZ STUDIO"
+      - text: CENZ STUDIO
+    - navigation "Main":
+      - link "Pipeline":
+        - /url: /en#pipeline
+      - link "Features":
+        - /url: /en#features
+      - link "Backup":
+        - /url: /en#backup
+      - link "Pricing":
+        - /url: /en#pricing
+      - link "Security":
+        - /url: /en#security
+    - button "Bahasa Indonesia": ID
+    - button "English" [pressed]: EN
+    - button "Login with Discord"
+  - main:
+    - heading "Privacy Policy" [level=1]
+    - heading "Information We Collect" [level=2]
+    - paragraph: "We collect only the information necessary to provide our service:"
+    - list:
+      - listitem: Discord account information (username, email, avatar) via OAuth
+      - listitem: Roblox account credentials (User ID, API Key) that you provide
+      - listitem: Audio conversion history and upload preferences
+      - listitem: Payment information processed securely through Midtrans
+    - heading "How We Use Your Information" [level=2]
+    - list:
+      - listitem: To authenticate your account via Discord OAuth
+      - listitem: To convert and upload audio files to your Roblox account
+      - listitem: To process subscription payments
+      - listitem: To provide customer support
+    - heading "Data Storage & Security" [level=2]
+    - paragraph: "Your data is stored securely using:"
+    - list:
+      - listitem: Encrypted database connections (MongoDB Atlas)
+      - listitem: Encrypted Roblox credentials using AES-256
+      - listitem: Secure file storage (Cloudflare R2)
+      - listitem: HTTPS encryption for all data transmission
+    - heading "Third-Party Services" [level=2]
+    - paragraph: "We use the following trusted third-party services:"
+    - list:
+      - listitem:
+        - strong: "Discord:"
+        - text: For authentication (OAuth)
+      - listitem:
+        - strong: "Roblox:"
+        - text: For audio upload via official Open Cloud API
+      - listitem:
+        - strong: "Midtrans:"
+        - text: For payment processing (QRIS) - PCI DSS compliant
+      - listitem:
+        - strong: "MongoDB Atlas:"
+        - text: For secure database hosting
+      - listitem:
+        - strong: "Cloudflare:"
+        - text: For file storage (R2)
+    - heading "Your Rights" [level=2]
+    - paragraph: "You have full control over your data:"
+    - list:
+      - listitem: Access your personal data at any time
+      - listitem: Request complete data deletion
+      - listitem: Unlink your Roblox accounts instantly
+      - listitem: Cancel your subscription without penalties
+      - listitem: Export your conversion history
+    - heading "Contact" [level=2]
+    - paragraph: "For privacy concerns or data requests, contact us at:"
+    - paragraph:
+      - text: "Email:"
+      - link "privacy@cenzstudio.com":
+        - /url: mailto:privacy@cenzstudio.com
+      - text: "Discord:"
+      - link "Join our server":
+        - /url: https://discord.gg/wmEXsuMtDM
+    - paragraph: "Last updated: March 1, 2026"
+  - contentinfo:
+    - paragraph: © 2026 CENZ STUDIO — AUDIO PIPELINE FOR ROBLOX
+    - link "Privacy Policy":
+      - /url: /en/privacy
+    - link "Terms of Service":
+      - /url: /en/terms
+    - link "Support":
+      - /url: https://discord.gg/wmEXsuMtDM
+  - alert

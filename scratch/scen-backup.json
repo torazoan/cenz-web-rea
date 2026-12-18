@@ -1,0 +1,1 @@
+{"browser":{"mode":"connect","cdp_endpoint":"http://127.0.0.1:9222","target_id":"0BBF1993866B1055A0AF46D6B32F26D4"},"start_url":{"url":"https://beta.cenzstudio.com/en/dashboard/backup"},"actions":[{"step_id":"wait","action":"wait_for_timeout","duration_ms":2500}],"capture":{"at_end":["url"],"events":[],"network":{"request_body":false,"response_body":false,"header_values":false}}}

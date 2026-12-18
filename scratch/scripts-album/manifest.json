@@ -1,0 +1,540 @@
+{
+  "capture_path": "C:\\Users\\bisma\\.gemini\\antigravity\\brain\\429b312c-ce10-4ee8-8d36-0316da00af24\\scratch\\cenzstudio\\rec-auth-album.json",
+  "capture_sha256": "37d3531ac621c0dc2d15d5f0fb67ccb1df3659a2c6d6bc793056cb26c128b1ac",
+  "capture_kind": "page-inspection",
+  "source_evidence_id": "ev_32adc831b4626baef9e0b2f938c87b2c2f70beca2948625b25f811685eb7591a",
+  "capture_completeness": {
+    "status": "policy_filtered",
+    "conditions": [
+      "attach_limited",
+      "policy_filtered"
+    ],
+    "policy_filtered_sections": [
+      "accessibility",
+      "console_text",
+      "json_body_shapes",
+      "metadata",
+      "resources",
+      "scripts",
+      "websocket_shapes",
+      "workers"
+    ],
+    "attach_limited_sections": [
+      "console_events",
+      "metadata",
+      "network_requests",
+      "websocket_connections",
+      "websocket_frames",
+      "workers"
+    ],
+    "truncated_sections": [],
+    "unavailable_sections": [
+      "workers"
+    ],
+    "excluded": [
+      {
+        "section": "accessibility",
+        "reason": "not_approved",
+        "count": 91
+      },
+      {
+        "section": "console_text",
+        "reason": "not_approved",
+        "count": null
+      },
+      {
+        "section": "json_body_shapes",
+        "reason": "not_approved",
+        "count": null
+      },
+      {
+        "section": "metadata",
+        "reason": "disallowed_origin",
+        "count": 5
+      },
+      {
+        "section": "resources",
+        "reason": "disallowed_origin",
+        "count": 1
+      },
+      {
+        "section": "resources",
+        "reason": "unsupported_url",
+        "count": 6
+      },
+      {
+        "section": "scripts",
+        "reason": "unattributed_origin",
+        "count": 16
+      },
+      {
+        "section": "scripts",
+        "reason": "unsupported_url",
+        "count": 15
+      },
+      {
+        "section": "websocket_shapes",
+        "reason": "not_approved",
+        "count": null
+      },
+      {
+        "section": "workers",
+        "reason": "out_of_target_scope",
+        "count": 2
+      },
+      {
+        "section": "workers",
+        "reason": "unattributed_target",
+        "count": 6
+      }
+    ],
+    "dropped_events": {
+      "scripts": 0,
+      "network_requests": 0,
+      "console_events": 0,
+      "websocket_connections": 0,
+      "websocket_frames": 0,
+      "webmcp_tools": 0,
+      "timeline_events": 0,
+      "total": 0
+    }
+  },
+  "output_directory": "C:\\Users\\bisma\\.gemini\\antigravity\\brain\\429b312c-ce10-4ee8-8d36-0316da00af24\\scratch\\cenzstudio\\scripts-album",
+  "analysis_input": {
+    "input_path": "C:\\Users\\bisma\\.gemini\\antigravity\\brain\\429b312c-ce10-4ee8-8d36-0316da00af24\\scratch\\cenzstudio\\scripts-album\\files",
+    "format": "directory"
+  },
+  "scripts": [
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_07cfe9a39dc7eef0757ec9c53ea42f1ecad51335d2b8360a0bc9023b584c27de",
+        "frame_id": "0BBF1993866B1055A0AF46D6B32F26D4",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://beta.cenzstudio.com/_next/static/chunks/62ffed9eaa506ff8.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/c6b29d677889432982d906764d759daf1b14fa283cbe69e1e7a61ca6a9ce1dc5/_next/static/chunks/62ffed9eaa506ff8.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "cf521dd1ca46f6d3f3fb0a87337c009aa2f37f54634820cc6a47929f67532dfc",
+        "bytes": 38325,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_147e560ffc5490e059f3d195c6d3e1e50bfc4bd71607b52472f4a9470070b746",
+        "frame_id": "0BBF1993866B1055A0AF46D6B32F26D4",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://beta.cenzstudio.com/_next/static/chunks/11674607f875d5bd.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/c6b29d677889432982d906764d759daf1b14fa283cbe69e1e7a61ca6a9ce1dc5/_next/static/chunks/11674607f875d5bd.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "606474f769bd2b44b0c6b09535d27398aa63cf79704f2ab50de47007f3242733",
+        "bytes": 29697,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_16a96eb99eab67bfe6794068806608c05ccb75accbc6dc45067d7772b655ff9e",
+        "frame_id": "0BBF1993866B1055A0AF46D6B32F26D4",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://beta.cenzstudio.com/_next/static/chunks/1e9f768250e0891c.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/c6b29d677889432982d906764d759daf1b14fa283cbe69e1e7a61ca6a9ce1dc5/_next/static/chunks/1e9f768250e0891c.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "358a9310a9cc38eb184d62f7de98d0a156602d8b3b3a96ea807fabf6dbb5de6b",
+        "bytes": 26559,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_173654500bd752d52ce28abc4845c18e55d54aa2a019db32e54dc3256f3550cc",
+        "frame_id": "0BBF1993866B1055A0AF46D6B32F26D4",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://beta.cenzstudio.com/_next/static/chunks/a6487cd389470b87.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/c6b29d677889432982d906764d759daf1b14fa283cbe69e1e7a61ca6a9ce1dc5/_next/static/chunks/a6487cd389470b87.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "6cbcf006cf1efbbd569edfd781502b9576d3070b40f58d67cffb91ea11e4b3f2",
+        "bytes": 42563,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_1c31daead6fbbb45b996eb16bd9eaa2e3d6d3683c123ba9a328fbd912591933e",
+        "frame_id": "0BBF1993866B1055A0AF46D6B32F26D4",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://beta.cenzstudio.com/_next/static/chunks/7ee478da8ce9b1f5.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/c6b29d677889432982d906764d759daf1b14fa283cbe69e1e7a61ca6a9ce1dc5/_next/static/chunks/7ee478da8ce9b1f5.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "9cb7e1edea122d1b6d3fcaceabdb5e5b4ba07ca78a500b5ebadc7c9ef7f523ab",
+        "bytes": 897,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_27071e6e53cbc48f7c1cd23819988e5a0b35246d65643e67edccc7231e1be443",
+        "frame_id": "0BBF1993866B1055A0AF46D6B32F26D4",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://beta.cenzstudio.com/_next/static/chunks/8baa84cd62919ac9.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/c6b29d677889432982d906764d759daf1b14fa283cbe69e1e7a61ca6a9ce1dc5/_next/static/chunks/8baa84cd62919ac9.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "3e32f6954b9ab213a2f32360693cfa640115b40722d193a10aed30ca0ab8ea1b",
+        "bytes": 224413,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_2c71ffa212cbd1aca4e9f7cb990265c50a06d5722326ea52e088195c22449a8d",
+        "frame_id": "0BBF1993866B1055A0AF46D6B32F26D4",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://beta.cenzstudio.com/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/c6b29d677889432982d906764d759daf1b14fa283cbe69e1e7a61ca6a9ce1dc5/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "ccf00d1923b0131a10e0c6d26f95e5dee6ebf8621a27e83c5a2f68a2e0093142",
+        "bytes": 12332,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_3d9d4d476b814e74bef36e12567ed1876881afac085f5c1352cecdb682f9805a",
+        "frame_id": "0BBF1993866B1055A0AF46D6B32F26D4",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://beta.cenzstudio.com/_next/static/chunks/c233139b2bded0de.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/c6b29d677889432982d906764d759daf1b14fa283cbe69e1e7a61ca6a9ce1dc5/_next/static/chunks/c233139b2bded0de.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "14cea2319c76c67e5c097d2e152188e32c34d253d670bbc89571262f0bc739f3",
+        "bytes": 24126,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_4b499584a807e428179154af2c6c776b3fb5f8d130782af2e303f669bcfcb315",
+        "frame_id": "0BBF1993866B1055A0AF46D6B32F26D4",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://beta.cenzstudio.com/_next/static/chunks/12daa96885968840.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/c6b29d677889432982d906764d759daf1b14fa283cbe69e1e7a61ca6a9ce1dc5/_next/static/chunks/12daa96885968840.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "6acdcdc4b36a46cd8d271b557572bf27ce6c47de2806fbf2a346b3b0d3d0e93e",
+        "bytes": 33299,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_54748fe3c9da789925a58608a96a570a2b5468ad14f31df62e6019e0c2221e96",
+        "frame_id": "0BBF1993866B1055A0AF46D6B32F26D4",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://beta.cenzstudio.com/_next/static/chunks/ff1a16fafef87110.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/c6b29d677889432982d906764d759daf1b14fa283cbe69e1e7a61ca6a9ce1dc5/_next/static/chunks/ff1a16fafef87110.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "e9786b1305894e4119bb9811a816dac9cf576755596dd989ee15b455749fc35e",
+        "bytes": 282,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_7aff60064a206f3911b429b5fbdd41ebab2943e8baf6bc6765c83328d71bb570",
+        "frame_id": "0BBF1993866B1055A0AF46D6B32F26D4",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://beta.cenzstudio.com/_next/static/chunks/74638d781bc60797.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/c6b29d677889432982d906764d759daf1b14fa283cbe69e1e7a61ca6a9ce1dc5/_next/static/chunks/74638d781bc60797.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "55c0a36dfe84834b503f06992ae75592031a3a93cbafea607e3e1d64023c5c5b",
+        "bytes": 1028,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_7ef9770e26c8bc531a940112bfdefeed6e8eb617d3e9415066859b612186b284",
+        "frame_id": "0BBF1993866B1055A0AF46D6B32F26D4",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://beta.cenzstudio.com/_next/static/chunks/694836347d1e5ef3.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/c6b29d677889432982d906764d759daf1b14fa283cbe69e1e7a61ca6a9ce1dc5/_next/static/chunks/694836347d1e5ef3.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "f1889f2652257a5c7042a579b97e4a1187164734394f6e8328468b8b412ba4e3",
+        "bytes": 30681,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_87815c95e570af0f50ad6e6776ced3290c54f9764c52d15a5fd4abb205b3432f",
+        "frame_id": "0BBF1993866B1055A0AF46D6B32F26D4",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://beta.cenzstudio.com/_next/static/chunks/turbopack-995a69fadeee4cf8.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/c6b29d677889432982d906764d759daf1b14fa283cbe69e1e7a61ca6a9ce1dc5/_next/static/chunks/turbopack-995a69fadeee4cf8.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "fad68ff2076335fcfc38c861205471e2025eea08ad9d2bb5382add1529863f94",
+        "bytes": 10268,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_94e14c650cee92d371a546198b08b4a45a963c77d504a974af79ee9151f2b6c4",
+        "frame_id": "0BBF1993866B1055A0AF46D6B32F26D4",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://beta.cenzstudio.com/_next/static/chunks/09a3c073771a5754.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/c6b29d677889432982d906764d759daf1b14fa283cbe69e1e7a61ca6a9ce1dc5/_next/static/chunks/09a3c073771a5754.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "9a35f2572b1b6f74606fe0cb3bf5526e343717d515169035c31f96f11ef5de6b",
+        "bytes": 30073,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_96f1a15f6926ef3fa9c8758cf9532d4fc482c70cdde8477b925822909cce498a",
+        "frame_id": "0BBF1993866B1055A0AF46D6B32F26D4",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://beta.cenzstudio.com/_next/static/chunks/05071ebaf3b40953.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/c6b29d677889432982d906764d759daf1b14fa283cbe69e1e7a61ca6a9ce1dc5/_next/static/chunks/05071ebaf3b40953.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "0631b579c7a2ebbefc1a5a701a6c5124381d2a4d8d20efd19a4acdb4008fe347",
+        "bytes": 1570,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_9e63a24b745544727f09c9c7370cb69729007dfc9f4fc6d9f569ad489c2af2a6",
+        "frame_id": "0BBF1993866B1055A0AF46D6B32F26D4",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://beta.cenzstudio.com/_next/static/chunks/51ddee8f1e24f7fa.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/c6b29d677889432982d906764d759daf1b14fa283cbe69e1e7a61ca6a9ce1dc5/_next/static/chunks/51ddee8f1e24f7fa.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "670f3ff56ff10d715b760285979248403917070eaee22cd5a33b537fd57f939c",
+        "bytes": 41031,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_d1a63d3ac72bd54a4eab703aaba3db3081e515c2f6c991679e8b75c51671063a",
+        "frame_id": "0BBF1993866B1055A0AF46D6B32F26D4",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://beta.cenzstudio.com/_next/static/chunks/0c487d9d1f45139e.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/c6b29d677889432982d906764d759daf1b14fa283cbe69e1e7a61ca6a9ce1dc5/_next/static/chunks/0c487d9d1f45139e.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "e570d5849eb7e206edc0c950f5c952aa0d5dc21099485d6e91ccfc860803f2e1",
+        "bytes": 34308,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_eb7d050f535e3e7805490245026ec1f777de0664343827cfa54e276e0f804c37",
+        "frame_id": "0BBF1993866B1055A0AF46D6B32F26D4",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://beta.cenzstudio.com/_next/static/chunks/44a7edeb27ecd66e.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/c6b29d677889432982d906764d759daf1b14fa283cbe69e1e7a61ca6a9ce1dc5/_next/static/chunks/44a7edeb27ecd66e.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "d3516487077584a80874f6f472bf484d213d9a6a4399af74b92a8c440dc39067",
+        "bytes": 34773,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_f86adbc250437312b9035e3c55d2eb7d08eb1227f0a9f044a8f7e11993b576eb",
+        "frame_id": "0BBF1993866B1055A0AF46D6B32F26D4",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://beta.cenzstudio.com/_next/static/chunks/813fa343b1ef2048.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/c6b29d677889432982d906764d759daf1b14fa283cbe69e1e7a61ca6a9ce1dc5/_next/static/chunks/813fa343b1ef2048.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "b67d22eaddbe917ff5d57abaf5253a1f0126c239dcfdffd3133234838c0db731",
+        "bytes": 111078,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    }
+  ],
+  "limitations": [
+    "Observation starts when REA attaches; prior network and console activity is unavailable.",
+    "Worker targets are a final inventory snapshot, not worker-session observation. Their attached flag describes any debugging client; this page-session collector does not observe worker network, console, or script events, and short-lived workers may be absent from the snapshot.",
+    "Raw network headers, bodies, cookies, storage values, console objects, and WebSocket payloads are never retained; explicitly requested primitive console text is retained verbatim, while payload captures retain value-free shapes.",
+    "Source maps are reported only as declarative URLs and are not fetched.",
+    "URL-less scripts and console events without an allowed source URL are excluded because their origin cannot be proven.",
+    "CDP discovery could not establish the target's debugger attachment state.",
+    "Only script bytes retained in this capture are exported. Sources are not refetched or executed, and a response or Debugger source does not prove execution.",
+    "Ordinary unambiguous URL paths preserve relative module layouts by origin, including case-distinct spellings. Query variants, exact path collisions, file/directory prefixes, inline sources, and unrepresentable paths are isolated. A case-distinct pair is isolated only when the destination filesystem cannot store both spellings; the record names that pair. Browser module relationships of isolated paths remain unknown.",
+    "Local JavaScript analysis does not implement browser import maps, root-relative URL resolution, remote URL loading, or browser runtime behavior. It may strip import queries and fragments; isolated variants are not canonical targets.",
+    "Source-map declarations are retained as metadata. No source maps or missing dependencies are fetched or reconstructed.",
+    "Scenario response bytes preserve the output of Playwright's Response.body() API; any source-body provenance caveat from the capture is retained in this manifest. Debugger sources are the exposed text encoded as UTF-8. Redacted bytes are exported exactly as retained, and may no longer parse as JavaScript."
+  ]
+}
